@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demander un devis événementiel à Nantes | SP Production</title>
+  <meta name="description" content="Contactez SP Production pour votre événement à Nantes : sonorisation, éclairage, animation musicale, location de matériel ou PhotoBooth.">
+  <link rel="icon" type="image/png" href="Images/020_1900c179_3c14_4a10_9ca9_484ae7a96921_190x182.png">
+  <link rel="apple-touch-icon" href="Images/020_1900c179_3c14_4a10_9ca9_484ae7a96921_190x182.png">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="container">
+    <div class="header-inner">
+      <a href="index.html" class="logo"><img src="Images/020_1900c179_3c14_4a10_9ca9_484ae7a96921_190x182.png" alt="SP Production" class="logo-img"><div class="logo-text"><span class="logo-name">SP Production</span><span class="logo-tagline">Créateur d'ambiances</span></div></a>
+      <nav class="nav">
+        <a href="a-propos.html" class="nav-link">À propos</a>
+        <a href="prestations.html" class="nav-link">Prestations</a>
+        <a href="location.html" class="nav-link">Location</a>
+        <a href="photobooth.html" class="nav-link">PhotoBooth</a>
+        <a href="galerie.html" class="nav-link">Galerie</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-cta">
+        <a href="#form" class="btn btn-primary">Demander un devis</a>
+        <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </div>
+</header>
+<nav class="mobile-nav">
+  <a href="a-propos.html" class="nav-link">À propos</a>
+  <a href="prestations.html" class="nav-link">Prestations</a>
+  <a href="location.html" class="nav-link">Location</a>
+  <a href="photobooth.html" class="nav-link">PhotoBooth</a>
+  <a href="galerie.html" class="nav-link">Galerie</a>
+  <a href="contact.html" class="nav-link">Contact</a>
+  <a href="#form" class="btn btn-primary">Demander un devis</a>
+</nav>
+
+<!-- HERO -->
+<section class="page-hero" style="height:50svh;">
+  <div class="hero-media">
+    <img src="Images/pictures%205/01_site_ambiance_home_scroll/022_tech_operator_in_a_dimly_lit_venue_1672x941.png"
+      alt="Opérateur technique SP Production en régie événementielle" loading="eager">
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="page-hero-content">
+    <div class="container">
+      <div class="section-label"><span class="t-overline">Contact & Devis</span></div>
+      <h1 class="t-h1">Demander un devis<br>pour votre événement</h1>
+    </div>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section style="background:var(--dark);padding:3rem 0 0;">
+  <div class="container">
+    <div class="reveal" style="max-width:760px;">
+      <p class="t-lead">Parlez-nous de votre projet : lieu, date, nombre de participants, ambiance recherchée et besoins techniques. SP Production vous répondra avec une proposition adaptée.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section class="section" style="background:var(--dark);padding-top:3rem;" id="form">
+  <div class="container">
+    <div class="form-section">
+
+      <!-- FORM LEFT -->
+      <div class="reveal">
+        <form class="sp-form" action="#" method="post" novalidate>
+
+          <!-- Étape 1 : Coordonnées -->
+          <div class="form-step">
+            <div class="form-step-title" data-num="1">Vos coordonnées</div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="prenom">Prénom *</label>
+                <input type="text" id="prenom" name="prenom" required placeholder="Votre prénom">
+              </div>
+              <div class="form-group">
+                <label for="nom">Nom *</label>
+                <input type="text" id="nom" name="nom" required placeholder="Votre nom">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="telephone">Téléphone *</label>
+                <input type="tel" id="telephone" name="telephone" required placeholder="06 00 00 00 00">
+              </div>
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required placeholder="votre@email.fr">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="adresse">Adresse postale</label>
+              <input type="text" id="adresse" name="adresse" placeholder="Votre adresse">
+            </div>
+          </div>
+
+          <!-- Étape 2 : Événement -->
+          <div class="form-step">
+            <div class="form-step-title" data-num="2">Votre événement</div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="type_evenement">Type d'événement *</label>
+                <select id="type_evenement" name="type_evenement" required>
+                  <option value="" disabled selected>Choisir</option>
+                  <option>Mariage</option>
+                  <option>Soirée privée</option>
+                  <option>Gala</option>
+                  <option>Séminaire</option>
+                  <option>Conférence</option>
+                  <option>Lancement de produit</option>
+                  <option>Team-building / incentive</option>
+                  <option>Congrès / salon</option>
+                  <option>Autre</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="date_evenement">Date de l'événement *</label>
+                <input type="date" id="date_evenement" name="date_evenement" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="adresse_evenement">Adresse de l'événement</label>
+              <input type="text" id="adresse_evenement" name="adresse_evenement" placeholder="Lieu, ville...">
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="heure_debut">Heure de début</label>
+                <input type="time" id="heure_debut" name="heure_debut">
+              </div>
+              <div class="form-group">
+                <label for="heure_fin">Heure de fin</label>
+                <input type="time" id="heure_fin" name="heure_fin">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="taille_lieu">Surface du lieu (m²)</label>
+                <input type="number" id="taille_lieu" name="taille_lieu" placeholder="Ex : 300" min="1">
+              </div>
+              <div class="form-group">
+                <label for="type_lieu">Type de lieu</label>
+                <select id="type_lieu" name="type_lieu">
+                  <option value="" disabled selected>Choisir</option>
+                  <option>Salle de réception</option>
+                  <option>Château / domaine</option>
+                  <option>Hôtel</option>
+                  <option>Halle / entrepôt</option>
+                  <option>Amphithéâtre</option>
+                  <option>Espace extérieur</option>
+                  <option>Restaurant</option>
+                  <option>Autre</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="nb_personnes">Nombre de personnes attendues</label>
+              <input type="number" id="nb_personnes" name="nb_personnes" placeholder="Ex : 150" min="1">
+            </div>
+          </div>
+
+          <!-- Étape 3 : Besoins -->
+          <div class="form-step">
+            <div class="form-step-title" data-num="3">Vos besoins</div>
+            <div class="form-group">
+              <label for="service_principal">Service principal souhaité *</label>
+              <select id="service_principal" name="service_principal" required>
+                <option value="" disabled selected>Choisir</option>
+                <option>Sonorisation</option>
+                <option>Éclairage événementiel</option>
+                <option>Animation musicale / DJ</option>
+                <option>Location de matériel</option>
+                <option>PhotoBooth</option>
+                <option>Prestation complète (son + lumière + animation)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Services complémentaires</label>
+              <div class="checkbox-group">
+                <label class="checkbox-label"><input type="checkbox" name="services" value="sono"> Sonorisation</label>
+                <label class="checkbox-label"><input type="checkbox" name="services" value="eclairage"> Éclairage</label>
+                <label class="checkbox-label"><input type="checkbox" name="services" value="dj"> Animation DJ</label>
+                <label class="checkbox-label"><input type="checkbox" name="services" value="location"> Location matériel</label>
+                <label class="checkbox-label"><input type="checkbox" name="services" value="photobooth"> PhotoBooth</label>
+                <label class="checkbox-label"><input type="checkbox" name="services" value="structure"> Structures</label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Étape 4 : Compléments -->
+          <div class="form-step">
+            <div class="form-step-title" data-num="4">Informations complémentaires</div>
+            <div class="form-group">
+              <label for="comment_connu">Comment avez-vous entendu parler de nous ?</label>
+              <select id="comment_connu" name="comment_connu">
+                <option value="" disabled selected>Choisir</option>
+                <option>Google / recherche web</option>
+                <option>Recommandation / bouche-à-oreille</option>
+                <option>Instagram / réseaux sociaux</option>
+                <option>Prestation précédente</option>
+                <option>Autre</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="deroulement">Déroulement de votre événement</label>
+              <textarea id="deroulement" name="deroulement" rows="3" placeholder="Programme, moments clés, transitions attendues..."></textarea>
+            </div>
+            <div class="form-group">
+              <label for="commentaire">Commentaire libre</label>
+              <textarea id="commentaire" name="commentaire" rows="4" placeholder="Toute information utile pour mieux comprendre votre projet, vos attentes, vos contraintes..."></textarea>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;font-size:0.8rem;padding:1.1rem 2rem;">
+            Envoyer ma demande
+          </button>
+          <p style="margin-top:1rem;font-size:0.75rem;color:rgba(244,241,234,0.35);text-align:center;">SP Production vous répondra dans les plus brefs délais avec une proposition adaptée à votre projet.</p>
+        </form>
+      </div>
+
+      <!-- CONTACT INFO RIGHT -->
+      <div class="reveal delay-2">
+        <div class="contact-info-card">
+          <div class="t-overline" style="margin-bottom:1.5rem;">Nous contacter directement</div>
+
+          <div class="contact-person">
+            <div class="contact-person-name">Sixte Rousselin</div>
+            <div class="contact-person-role">Co-fondateur</div>
+            <a href="tel:0789884356">07 89 88 43 56</a>
+          </div>
+
+          <div class="contact-person">
+            <div class="contact-person-name">Alexandre de Montbrillant</div>
+            <div class="contact-person-role">Co-fondateur</div>
+            <a href="tel:0789884356">07 89 88 43 56</a>
+          </div>
+
+          <div style="margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid rgba(244,241,234,0.08);">
+            <div class="t-overline" style="margin-bottom:0.75rem;">Email</div>
+            <a href="mailto:contact@spproduction.fr" style="font-size:0.9rem;color:rgba(244,241,234,0.6);transition:color 0.25s;word-break:break-word;"
+              onmouseover="this.style.color='var(--champagne)'" onmouseout="this.style.color='rgba(244,241,234,0.6)'">
+              contact@spproduction.fr
+            </a>
+          </div>
+
+          <div style="margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid rgba(244,241,234,0.08);">
+            <div class="t-overline" style="margin-bottom:0.75rem;">Adresse</div>
+            <p style="font-size:0.875rem;color:rgba(244,241,234,0.55);line-height:1.6;">
+              7 rue Lafayette<br>44000 Nantes
+            </p>
+          </div>
+
+          <div style="margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid rgba(244,241,234,0.08);">
+            <div class="t-overline" style="margin-bottom:1rem;">Nos services</div>
+            <div style="display:flex;flex-direction:column;gap:0.5rem;">
+              <a href="prestations.html" style="font-size:0.85rem;color:rgba(244,241,234,0.5);transition:color 0.25s;" onmouseover="this.style.color='var(--white)'" onmouseout="this.style.color='rgba(244,241,234,0.5)'">→ Prestations événementielles</a>
+              <a href="location.html" style="font-size:0.85rem;color:rgba(244,241,234,0.5);transition:color 0.25s;" onmouseover="this.style.color='var(--white)'" onmouseout="this.style.color='rgba(244,241,234,0.5)'">→ Location de matériel</a>
+              <a href="photobooth.html" style="font-size:0.85rem;color:rgba(244,241,234,0.5);transition:color 0.25s;" onmouseover="this.style.color='var(--white)'" onmouseout="this.style.color='rgba(244,241,234,0.5)'">→ Location PhotoBooth</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><img src="Images/020_1900c179_3c14_4a10_9ca9_484ae7a96921_190x182.png" alt="SP Production" class="logo-img"><div class="logo-text"><span class="logo-name">SP Production</span><span class="logo-tagline">Créateur d'ambiances</span></div></a>
+        <p class="footer-tagline" style="margin-top:1.25rem;">La maîtrise technique, au service de l'expérience vécue.</p>
+      </div>
+      <div class="footer-col"><h5>Navigation</h5><ul><li><a href="a-propos.html">À propos</a></li><li><a href="prestations.html">Prestations</a></li><li><a href="location.html">Location matériel</a></li><li><a href="photobooth.html">PhotoBooth</a></li><li><a href="galerie.html">Galerie</a></li><li><a href="contact.html">Contact / Devis</a></li></ul></div>
+      <div class="footer-col"><h5>Services</h5><ul><li><a href="prestations.html">Sonorisation Nantes</a></li><li><a href="prestations.html">Éclairage événementiel</a></li><li><a href="prestations.html">DJ mariage Nantes</a></li><li><a href="location.html">Location sono Nantes</a></li><li><a href="photobooth.html">PhotoBooth Nantes</a></li></ul></div>
+      <div class="footer-col"><h5>Contact</h5><div class="footer-contact-item"><strong>Sixte Rousselin</strong><a href="tel:0789884356">07 89 88 43 56</a></div><div class="footer-contact-item"><strong>Alexandre de Montbrillant</strong><a href="tel:0789884356">07 89 88 43 56</a></div><div class="footer-contact-item" style="margin-top:0.75rem;"><a href="mailto:contact@spproduction.fr">contact@spproduction.fr</a><span>7 rue Lafayette, 44000 Nantes</span></div></div>
+    </div>
+    <div class="footer-bottom">
+      <p>SP Production © 2025 — Tous droits réservés</p>
+      <div class="footer-legal"><a href="mentions-legales.html">Mentions légales</a><a href="politique-confidentialite.html">Politique de confidentialité</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
